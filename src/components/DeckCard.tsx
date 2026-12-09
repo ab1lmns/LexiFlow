@@ -78,7 +78,7 @@ export const DeckCard: React.FC<DeckCardProps> = ({ deck, progressMap, onClick }
               className="transition-colors"
               style={{ color: 'var(--accent-1)' }}
             >
-              7 режимов практики
+              8 режимов практики
             </span>
             <span
               className="w-7 h-7 rounded-full flex items-center justify-center transition-all duration-300 group-hover:translate-x-0.5 group-hover:-translate-y-0.5"

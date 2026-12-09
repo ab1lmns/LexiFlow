@@ -47,6 +47,7 @@ import { WriteMode } from './components/modes/WriteMode';
 import { SprintMode } from './components/modes/SprintMode';
 import { BuilderMode } from './components/modes/BuilderMode';
 import { TestMode } from './components/modes/TestMode';
+import { ContextMode } from './components/modes/ContextMode';
 
 const STORAGE_KEYS = {
   CUSTOM_DECKS: 'lexiflow_custom_decks_v1',
@@ -552,6 +553,14 @@ export function App() {
               )}
               {activeMode === 'builder' && (
                 <BuilderMode
+                  deck={liveSelectedDeck}
+                  soundEnabled={stats.soundEnabled}
+                  onExit={() => setActiveMode(null)}
+                  onRecordResult={handleRecordResult}
+                />
+              )}
+              {activeMode === 'context' && (
+                <ContextMode
                   deck={liveSelectedDeck}
                   soundEnabled={stats.soundEnabled}
                   onExit={() => setActiveMode(null)}

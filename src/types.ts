@@ -38,7 +38,8 @@ export type StudyMode =
   | 'write'
   | 'sprint'
   | 'builder'
-  | 'test';
+  | 'test'
+  | 'context';
 
 export type ThemeId =
   | 'amber-noir'

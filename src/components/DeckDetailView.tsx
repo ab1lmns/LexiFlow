@@ -9,6 +9,7 @@ import {
   Flame,
   Puzzle,
   ClipboardCheck,
+  BookText,
   Volume2,
   Star,
   Search,
@@ -112,6 +113,13 @@ export const DeckDetailView: React.FC<DeckDetailViewProps> = ({
       title: 'Конструктор букв',
       subtitle: 'Собери английское слово из перемешанных плиток',
       icon: <Puzzle className="w-5 h-5" />,
+    },
+    {
+      id: 'context',
+      title: 'Контекст и предложения',
+      subtitle: 'AI придумывает новые предложения, а ты вставляешь слова и пишешь свои',
+      icon: <BookText className="w-5 h-5" />,
+      badge: 'AI',
     },
     {
       id: 'test',

@@ -98,7 +98,7 @@ export const HomeView: React.FC<HomeViewProps> = ({
               className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full text-xs font-mono font-bold tracking-wide accent-badge"
             >
               <Sparkles className="w-3.5 h-3.5" />
-              <span>7 РЕЖИМОВ • УМНЫЕ 3D-КАРТОЧКИ • A1–C1</span>
+              <span>8 РЕЖИМОВ • УМНЫЕ 3D-КАРТОЧКИ • A1–C1</span>
             </motion.div>
 
             <motion.h1
